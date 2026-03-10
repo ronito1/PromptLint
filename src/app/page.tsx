@@ -372,7 +372,7 @@ export default function HomePage() {
               <button className="btnSecondary" onClick={() => onCopy(prompt)} disabled={prompt.trim().length === 0}>
                 Copy
               </button>
-              <button className="btn" onClick={onAnalyze} disabled={!canAnalyze}>
+              <button className="btn" onClick={() => void onAnalyze()} disabled={!canAnalyze}>
                 {state.kind === "loading" ? "Analyzing…" : "Analyze"}
               </button>
             </div>
